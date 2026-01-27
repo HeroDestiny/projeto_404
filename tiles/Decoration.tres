@@ -1,10 +1,11 @@
-[gd_resource type="TileSet" load_steps=11 format=3 uid="uid://cotna80d6ii41"]
+[gd_resource type="TileSet" load_steps=13 format=3 uid="uid://cotna80d6ii41"]
 
 [ext_resource type="Texture2D" uid="uid://cpk3kh4ka0lt6" path="res://sprites/Seasonal Tilesets/1 - Grassland/Grassland_entities (16 x 16).png" id="1_msuef"]
 [ext_resource type="Texture2D" uid="uid://udm8i08ye1yc" path="res://sprites/Seasonal Tilesets/5 - Misc. universal tiles/House (112 x 96).png" id="2_xu6sn"]
 [ext_resource type="Texture2D" uid="uid://b1582dqu42asy" path="res://sprites/Seasonal Tilesets/5 - Misc. universal tiles/Flowers (16 x 16).png" id="3_1031y"]
 [ext_resource type="Texture2D" uid="uid://cst104wv24q5y" path="res://sprites/Seasonal Tilesets/3 - Tropics/Tropics_entities (16 x 16).png" id="4_xu6sn"]
 [ext_resource type="Texture2D" uid="uid://dar3fhiltdvvx" path="res://sprites/Seasonal Tilesets/2 - Autumn Forest/Autumn_entities (16 x 16).png" id="5_1031y"]
+[ext_resource type="Texture2D" uid="uid://dc514gxrgbeo" path="res://sprites/Seasonal Tilesets/5 - Misc. universal tiles/Snack_machine_Bench_Trash_bin (16 x 16).png" id="6_nuis0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2bw7f"]
 texture = ExtResource("1_msuef")
@@ -86,15 +87,25 @@ texture = ExtResource("4_xu6sn")
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_whjr5"]
 texture = ExtResource("5_1031y")
 9:1/0 = 0
+9:1/0/z_index = 1
 10:1/0 = 0
+10:1/0/z_index = 1
 11:1/0 = 0
+11:1/0/z_index = 1
 15:1/0 = 0
+15:1/0/z_index = 1
 16:1/0 = 0
+16:1/0/z_index = 1
 17:1/0 = 0
+17:1/0/z_index = 1
 9:3/0 = 0
+9:3/0/z_index = 1
 10:3/0 = 0
+10:3/0/z_index = 1
 11:3/0 = 0
+11:3/0/z_index = 1
 12:3/0 = 0
+12:3/0/z_index = 1
 14:3/0 = 0
 15:3/0 = 0
 16:3/0 = 0
@@ -110,9 +121,16 @@ texture = ExtResource("5_1031y")
 1:1/size_in_atlas = Vector2i(3, 3)
 1:1/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7iujp"]
+texture = ExtResource("6_nuis0")
+1:1/size_in_atlas = Vector2i(6, 2)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 8)
+
 [resource]
 sources/0 = SubResource("TileSetAtlasSource_2bw7f")
 sources/1 = SubResource("TileSetAtlasSource_pjweu")
 sources/2 = SubResource("TileSetAtlasSource_b4wyr")
 sources/3 = SubResource("TileSetAtlasSource_1031y")
 sources/4 = SubResource("TileSetAtlasSource_whjr5")
+sources/5 = SubResource("TileSetAtlasSource_7iujp")

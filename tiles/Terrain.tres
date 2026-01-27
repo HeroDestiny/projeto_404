@@ -1,9 +1,10 @@
-[gd_resource type="TileSet" load_steps=12 format=3 uid="uid://cvapubsdj01lw"]
+[gd_resource type="TileSet" load_steps=15 format=3 uid="uid://cvapubsdj01lw"]
 
 [ext_resource type="Texture2D" uid="uid://cvn6extj3fsni" path="res://sprites/Seasonal Tilesets/1 - Grassland/Terrain (16 x 16).png" id="1_7pp3g"]
 [ext_resource type="Texture2D" uid="uid://buynk1gnlrhl1" path="res://sprites/Seasonal Tilesets/2 - Autumn Forest/Terrain (16 x 16).png" id="2_8onxb"]
 [ext_resource type="Texture2D" uid="uid://diuwdwriwx08i" path="res://sprites/Seasonal Tilesets/3 - Tropics/Terrain (16 x 16).png" id="3_8onxb"]
 [ext_resource type="Texture2D" uid="uid://cst104wv24q5y" path="res://sprites/Seasonal Tilesets/3 - Tropics/Tropics_entities (16 x 16).png" id="4_vq50o"]
+[ext_resource type="Texture2D" uid="uid://ismd0a7w6ydm" path="res://sprites/Seasonal Tilesets/5 - Misc. universal tiles/Lava_frames (16 x 32).png" id="5_324lj"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_8onxb"]
 tile_data = PackedInt32Array(0, 589826, 3, 1, 655362, 3, 2, 786434, 3, 3, 851970, 3)
@@ -13,6 +14,9 @@ tile_data = PackedInt32Array(0, 589825, 3, 1, 655361, 3, 2, 786433, 3, 3, 851969
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_kjpss"]
 tile_data = PackedInt32Array(0, 720899, 2, 65536, 720899, 3, 131072, 983043, 3, 196608, 983043, 3, 1, 786435, 2, 2, 851971, 2, 65538, 851971, 3, 131074, 851971, 3, 196610, 851971, 3, 3, 917507, 2, 4, 983043, 2, 65540, 983043, 3, 131076, 983043, 3, 196612, 983043, 3)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_r0ryr"]
+tile_data = PackedInt32Array(131072, 131074, 3, 1, 65538, 3, 65537, 196610, 5, 131073, 131074, 3, 2, 131074, 3, 65538, 196610, 4, 131074, 131074, 3, 3, 131074, 3, 65539, 196610, 4, 131075, 131074, 3, 4, 131074, 3, 65540, 196610, 4, 131076, 131074, 3, 5, 131074, 3, 65541, 196610, 4, 131077, 131074, 3, 6, 131074, 3, 65542, 196610, 4, 131078, 131074, 3, 7, 131074, 3, 65543, 196610, 4, 131079, 131074, 3, 8, 458754, 3, 65544, 327682, 5, 131080, 131074, 3, 131081, 458754, 3)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yl7wc"]
 resource_name = "Grass"
@@ -238,12 +242,6 @@ texture = ExtResource("3_8onxb")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xekru"]
 texture = ExtResource("4_vq50o")
-1:1/0 = 0
-2:1/0 = 0
-3:1/0 = 0
-1:2/0 = 0
-2:2/0 = 0
-3:2/0 = 0
 11:2/0 = 0
 11:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0, -8, 0)
 11:2/0/physics_layer_0/polygon_0/one_way = true
@@ -259,8 +257,6 @@ texture = ExtResource("4_vq50o")
 15:2/0 = 0
 15:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0, -8, 0)
 15:2/0/physics_layer_0/polygon_0/one_way = true
-2:3/0 = 0
-3:3/0 = 0
 5:3/0 = 0
 6:3/0 = 0
 7:3/0 = 0
@@ -277,6 +273,27 @@ texture = ExtResource("4_vq50o")
 12:8/0 = 0
 13:8/0 = 0
 14:8/0 = 0
+1:1/size_in_atlas = Vector2i(3, 3)
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x23o1"]
+texture = ExtResource("5_324lj")
+0:0/animation_columns = 2
+0:0/0 = 0
+1:0/animation_columns = 2
+1:0/0 = 0
+2:0/animation_columns = 2
+2:0/0 = 0
+3:0/animation_columns = 2
+3:0/0 = 0
+0:1/animation_columns = 2
+0:1/0 = 0
+1:1/animation_columns = 2
+1:1/0 = 0
+2:1/animation_columns = 2
+2:1/0 = 0
+3:1/animation_columns = 2
+3:1/0 = 0
 
 [resource]
 physics_layer_0/collision_layer = 1
@@ -285,6 +302,8 @@ sources/0 = SubResource("TileSetAtlasSource_yl7wc")
 sources/1 = SubResource("TileSetAtlasSource_vq50o")
 sources/2 = SubResource("TileSetAtlasSource_kjpss")
 sources/3 = SubResource("TileSetAtlasSource_xekru")
+sources/4 = SubResource("TileSetAtlasSource_x23o1")
 pattern_0 = SubResource("TileMapPattern_8onxb")
 pattern_1 = SubResource("TileMapPattern_vq50o")
 pattern_2 = SubResource("TileMapPattern_kjpss")
+pattern_3 = SubResource("TileMapPattern_r0ryr")
